@@ -1,0 +1,13 @@
+torch
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+sentencepiece
+sacrebleu
+datasets
+pyarrow
+huggingface_hub
+wandb
+schedulefree
